@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+data/
+saved_models/
+predictions_details/
+inference_results_*/
+features_*.csv
+*_run.ipynb
